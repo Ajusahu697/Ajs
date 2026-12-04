@@ -32,6 +32,7 @@ SCOPES = [
 # Games map (api -> YonoPanel app_slug, ui -> Dashboard display name)
 GAME_MAP = {
     "567slots": {"api": "567_Slot", "ui": "567slots"},
+    "Spindost": {"api": "spin_dost", "ui": "spindost"},
     "MBMBet": {"api": "mbm_bet", "ui": "MBMBet"},
     "Bingo": {"api": "bingo_101", "ui": "Bingo"},
     "IndSlots": {"api": "ind_slots", "ui": "IndSlots"},
