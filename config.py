@@ -62,6 +62,7 @@ GAME_MAP = {
     "SagaSlots": {"api": "saga_slots", "ui": "SagaSlots"},
     "LoveRummy": {"api": "love_rummy", "ui": "LoveRummy"},
     "JaiHo777": {"api": "jaiho_777", "ui": "JaiHo777"},
+    "Hindi777": {"api": "hindi_777", "ui": "Hindi777"},
 }
 
 API_TO_UI = {}
