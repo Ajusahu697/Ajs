@@ -61,10 +61,14 @@ GAME_MAP = {
     "Spin101": {"api": "spin_101", "ui": "Spin101"},
     "SagaSlots": {"api": "saga_slots", "ui": "SagaSlots"},
     "LoveRummy": {"api": "love_rummy", "ui": "LoveRummy"},
+    "SpinWinner": {"api": "spin_winner", "ui": "SpinWinner"},
     "JaiHo777": {"api": "jaiho_777", "ui": "JaiHo777"},
+    "JeetSpin": {"api": "jeet_spin", "ui": "JeetSpin"},
+    "SpinGold": {"api": "spin_gold", "ui": "SpinGold"},
+    "JaiHoSpin": {"api": "jaiho_spin", "ui": "JaiHoSpin"},
     "Hindi777": {"api": "hindi_777", "ui": "Hindi777"},
+    "JaiHoRummy": {"api": "jaiho_rummy", "ui": "JaiHoRummy"}
 }
-
 API_TO_UI = {}
 for k, v in GAME_MAP.items():
     API_TO_UI[v["api"].lower()] = v["ui"]
